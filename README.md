@@ -1,17 +1,42 @@
-<h2 align="left">
- <abc>
-  <br>Hi there! <img src="https://user-images.githubusercontent.com/42378118/110234147-e3259600-7f4e-11eb-95be-0c4047144dea.gif" width="30"><br>
-  <br> I'm Miguel, a Software Engineering student :computer:<br>
-  <div style="float:left;">Currently working for Capgemini Spain   <img src="https://github.com/MGP-71/MGP-71/blob/main/rsc/cap.png" width="30"/>
-</div>
-  <br>
-    <img src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif" alt="Coder GIF" width="500">
- </abc>
-</h2>
+<p align="center">
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/name-plate-narrow.svg">
+    <img src="assets/name-plate.svg" width="100%" alt="Miguel, full stack developer, Oviedo">
+  </picture>
+</p>
 
-<a href="https://github.com/anuraghazra/github-readme-stats">
-  <img height=150 align="center" src="https://github-readme-stats.vercel.app/api?username=MGP-71" />
-</a>
-<a href="https://github.com/anuraghazra/convoychat">
-  <img height=150 align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=MGP-71&layout=compact&langs_count=8&card_width=300" />
-</a>
+<p align="center">Software Engineering graduate from the University of Oviedo.</p>
+
+<br>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/labels/frontend-dark.svg">
+    <img src="assets/labels/frontend-light.svg" height="15" alt="Frontend">
+  </picture>
+  <br>
+  <img src="assets/plates/angular.svg" height="40" alt="Angular">
+  <img src="assets/plates/typescript.svg" height="40" alt="TypeScript">
+  <img src="assets/plates/vue.svg" height="40" alt="Vue 3">
+  <img src="assets/plates/tailwind.svg" height="40" alt="Tailwind CSS">
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/labels/backend-dark.svg">
+    <img src="assets/labels/backend-light.svg" height="15" alt="Backend and data">
+  </picture>
+  <br>
+  <img src="assets/plates/java.svg" height="40" alt="Java">
+  <img src="assets/plates/spring-boot.svg" height="40" alt="Spring Boot">
+  <img src="assets/plates/nodejs.svg" height="40" alt="Node.js">
+  <img src="assets/plates/express.svg" height="40" alt="Express">
+  <img src="assets/plates/mongodb.svg" height="40" alt="MongoDB">
+</p>
+
+<br>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/miguel-gp/"><img src="assets/plates/linkedin.svg" height="50" alt="Connect on LinkedIn"></a>
+  <a href="mailto:miguelgayolpertierra@gmail.com"><img src="assets/plates/email.svg" height="50" alt="Send an email"></a>
+</p>
